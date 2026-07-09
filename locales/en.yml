@@ -1,0 +1,6 @@
+en:
+  theme_metadata:
+    description: "A dropdown header for Discourse"
+  js:
+    custom_header:
+      toggle: "Show header links"

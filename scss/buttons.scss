@@ -1,0 +1,45 @@
+.btn-custom-header-dropdown-mobile {
+  display: flex;
+  align-items: center;
+  -webkit-tap-highlight-color: transparent;
+
+  .btn {
+    background: transparent;
+    border: none;
+    box-shadow: none;
+    font-size: var(--font-up-4);
+    color: var(--header_primary-low-mid);
+    -webkit-tap-highlight-color: transparent;
+
+    .d-icon {
+      color: var(--header_primary-low-mid);
+    }
+
+    &:hover,
+    &:active,
+    &:focus,
+    &:focus-visible {
+      background: transparent;
+      border: none;
+      box-shadow: none;
+      outline: none;
+
+      .d-icon {
+        color: var(--header_primary-low-mid);
+      }
+    }
+
+    .discourse-no-touch &:hover,
+    .discourse-no-touch &:focus-visible {
+      background-color: var(--d-header-icon-background--hover, transparent);
+
+      .d-icon {
+        color: var(--d-header-icon-color--hover, var(--header_primary-low-mid));
+      }
+    }
+
+    &:active .d-icon {
+      opacity: 0.75;
+    }
+  }
+}
